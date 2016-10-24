@@ -13,4 +13,4 @@
 1. break down work to be done in front end framework in tasks (issues)
 1. break down work to be done in back end framework in tasks (issues)
 
-# ### **project tab will be used to track all planning **
+# project tab will be used to track all planning
