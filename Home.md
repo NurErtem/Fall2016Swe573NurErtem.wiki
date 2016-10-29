@@ -1,4 +1,6 @@
-# the wiki will be used as a in depth repo for all the research done
+# the wiki will be used as a repo for the required documentation
+## main wikis will be linked from the home page
+
 
 # the wiki will include the following:
 
