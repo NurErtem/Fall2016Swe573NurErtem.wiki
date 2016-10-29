@@ -1,0 +1,2 @@
+Extensive SDD with * Functional Modelling: Use Cases and Activity -- Diagrams Structural Modelling: System classes
+Behavioural modelling -- Sequence Diagrams -- User Interface Design Use Cases, Action Diagrams, Class diagrams
