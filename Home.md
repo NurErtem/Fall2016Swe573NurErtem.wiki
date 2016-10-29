@@ -2,6 +2,6 @@
 
 # the wiki will include the following:
 
-* links to the useful resources
-* detailed documentation on why the certain project decisions were made
-* detailed documentation research made for this project
+* links to the required documentation 
+* detailed documentation on the research made for the project 
+* 
