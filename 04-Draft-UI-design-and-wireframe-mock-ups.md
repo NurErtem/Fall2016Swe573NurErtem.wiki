@@ -3,11 +3,33 @@
 [You can view and comment the draw.io mock up link here]
 (https://drive.google.com/file/d/0B-1y2ZQCjTGvQ2pMNzR6UVNzMnM/view?usp=sharing)
 
-
+### Here are the screenshots of the mock up for easy referral: 
 ![Home Page](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/karmacircle1%20(1).png)
+## Welcome page
 
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/karmacircle1%20(2).png)
+## Create account page
 
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg3.png)
+## create profile page
 
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg4.png)
+## Home page
+
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg5.png)
+## adding activities page
+
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg6.png)
+## adding food page
+
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg7.png)
+## adding food page continued
+
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg8.png)
+## adding mood page 
+
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg9.png)
+## history page
 
 
 
