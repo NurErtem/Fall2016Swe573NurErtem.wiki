@@ -4,18 +4,18 @@
 (https://drive.google.com/file/d/0B-1y2ZQCjTGvQ2pMNzR6UVNzMnM/view?usp=sharing)
 
 ### Here are the screenshots of the mock up for easy referral: 
+
 ## Welcome page
 ![Home Page](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/karmacircle1%20(1).png)
 
 ## Create account page
 ![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/karmacircle1%20(2).png)
 
-
-![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg3.png)
 ## create profile page
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg3.png)
 
-![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg4.png)
 ## Home page
+![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg4.png)
 
 ## adding activities page
 ![](https://github.com/NurErtem/Fall2016Swe573NurErtem/blob/master/documents/MockUpFolder/pg5.png)
